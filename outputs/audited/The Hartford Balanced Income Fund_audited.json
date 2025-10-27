@@ -1,0 +1,1627 @@
+{
+    "status": "audited",
+    "Fund name": "The Hartford Balanced Income Fund",
+    "Report as-of-date": "April 30, 2025",
+    "Schedule of Investments": [
+        {
+            "Security name": "Sasol Financing USA LLC 4.50%, 11/08/2027(1)",
+            "Security type": "CONVERTIBLE BONDS",
+            "Country": "USA",
+            "Sector": "Chemicals",
+            "Number of shares": "0",
+            "Principle": "1400000",
+            "Market value": "1235500",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Global Payments, Inc. 1.50%, 03/01/2031",
+            "Security type": "CONVERTIBLE BONDS",
+            "Country": "USA",
+            "Sector": "Commercial Services",
+            "Number of shares": "0",
+            "Principle": "1847000",
+            "Market value": "1636442",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Qiagen NV 2.50%, 09/10/2031(1)",
+            "Security type": "CONVERTIBLE BONDS",
+            "Country": "NLD",
+            "Sector": "Healthcare - Products",
+            "Number of shares": "0",
+            "Principle": "1400000",
+            "Market value": "1421215",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Meritage Homes Corp. 1.75%, 05/15/2028(2)",
+            "Security type": "CONVERTIBLE BONDS",
+            "Country": "USA",
+            "Sector": "Home Builders",
+            "Number of shares": "0",
+            "Principle": "1517000",
+            "Market value": "1473007",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Uber Technologies, Inc. 0.88%, 12/01/2028",
+            "Security type": "CONVERTIBLE BONDS",
+            "Country": "USA",
+            "Sector": "Internet",
+            "Number of shares": "0",
+            "Principle": "1182000",
+            "Market value": "1549011",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Seagate HDD Cayman 3.50%, 06/01/2028",
+            "Security type": "CONVERTIBLE BONDS",
+            "Country": "USA",
+            "Sector": "IT Services",
+            "Number of shares": "0",
+            "Principle": "1150000",
+            "Market value": "1454750",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Carnival Corp. 5.75%, 12/01/2027",
+            "Security type": "CONVERTIBLE BONDS",
+            "Country": "USA",
+            "Sector": "Leisure Time",
+            "Number of shares": "0",
+            "Principle": "700000",
+            "Market value": "1119300",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "NCL Corp. Ltd. 2.50%, 02/15/2027",
+            "Security type": "CONVERTIBLE BONDS",
+            "Country": "BHM",
+            "Sector": "Leisure Time",
+            "Number of shares": "0",
+            "Principle": "1375000",
+            "Market value": "1326875",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Northern Oil & Gas, Inc. 3.63%, 04/15/2029",
+            "Security type": "CONVERTIBLE BONDS",
+            "Country": "USA",
+            "Sector": "Oil & Gas",
+            "Number of shares": "0",
+            "Principle": "1175000",
+            "Market value": "1125533",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Jazz Investments I Ltd. 2.00%, 06/15/2026",
+            "Security type": "CONVERTIBLE BONDS",
+            "Country": "IRL",
+            "Sector": "Pharmaceuticals",
+            "Number of shares": "0",
+            "Principle": "350000",
+            "Market value": "359794",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Jazz Investments I Ltd. 3.13%, 09/15/2030(2)",
+            "Security type": "CONVERTIBLE BONDS",
+            "Country": "IRL",
+            "Sector": "Pharmaceuticals",
+            "Number of shares": "0",
+            "Principle": "925000",
+            "Market value": "1004519",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Rexford Industrial Realty LP 4.13%, 03/15/2029(2)",
+            "Security type": "CONVERTIBLE BONDS",
+            "Country": "USA",
+            "Sector": "Real Estate Investment Trusts",
+            "Number of shares": "0",
+            "Principle": "1650000",
+            "Market value": "1608750",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Rexford Industrial Realty LP 4.38%, 03/15/2027(2)",
+            "Security type": "CONVERTIBLE BONDS",
+            "Country": "USA",
+            "Sector": "Real Estate Investment Trusts",
+            "Number of shares": "0",
+            "Principle": "800000",
+            "Market value": "789600",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Synaptics, Inc. 0.75%, 12/01/2031(2)",
+            "Security type": "CONVERTIBLE BONDS",
+            "Country": "USA",
+            "Sector": "Semiconductors",
+            "Number of shares": "0",
+            "Principle": "1450000",
+            "Market value": "1274550",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Clear Channel Outdoor Holdings, Inc. 7.50%, 06/01/2029(2)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Advertising",
+            "Number of shares": "0",
+            "Principle": "1775000",
+            "Market value": "1454790",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Clear Channel Outdoor Holdings, Inc. 7.88%, 04/01/2030(2)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Advertising",
+            "Number of shares": "0",
+            "Principle": "725000",
+            "Market value": "725325",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Clear Channel Outdoor Holdings, Inc. 9.00%, 09/15/2028(2)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Advertising",
+            "Number of shares": "0",
+            "Principle": "4785000",
+            "Market value": "4952733",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Lamar Media Corp. 3.75%, 02/15/2028",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Advertising",
+            "Number of shares": "0",
+            "Principle": "1460000",
+            "Market value": "1392625",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Outfront Media Capital LLC/Outfront Media Capital Corp. 4.25%, 01/15/2029(2)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Advertising",
+            "Number of shares": "0",
+            "Principle": "640000",
+            "Market value": "594405",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "BAE Systems PLC 5.13%, 03/26/2029(2)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "GBR",
+            "Sector": "Aerospace & Defense",
+            "Number of shares": "0",
+            "Principle": "10242000",
+            "Market value": "10457300",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "BAE Systems PLC 5.25%, 03/26/2031(2)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "GBR",
+            "Sector": "Aerospace & Defense",
+            "Number of shares": "0",
+            "Principle": "8925000",
+            "Market value": "9148137",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "BAE Systems PLC 5.30%, 03/26/2034(2)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "GBR",
+            "Sector": "Aerospace & Defense",
+            "Number of shares": "0",
+            "Principle": "16929000",
+            "Market value": "17135175",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "BAE Systems PLC 5.50%, 03/26/2054(2)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "GBR",
+            "Sector": "Aerospace & Defense",
+            "Number of shares": "0",
+            "Principle": "3185000",
+            "Market value": "3092118",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Boeing Co. 3.63%, 02/01/2031",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Aerospace & Defense",
+            "Number of shares": "0",
+            "Principle": "25000",
+            "Market value": "23358",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Boeing Co. 5.04%, 05/01/2027",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Aerospace & Defense",
+            "Number of shares": "0",
+            "Principle": "10614000",
+            "Market value": "10685283",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Boeing Co. 5.15%, 05/01/2030",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Aerospace & Defense",
+            "Number of shares": "0",
+            "Principle": "62000",
+            "Market value": "62591",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Boeing Co. 5.71%, 05/01/2040",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Aerospace & Defense",
+            "Number of shares": "0",
+            "Principle": "9650000",
+            "Market value": "9367870",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Boeing Co. 5.81%, 05/01/2050",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Aerospace & Defense",
+            "Number of shares": "0",
+            "Principle": "12170000",
+            "Market value": "11407098",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Boeing Co. 6.39%, 05/01/2031",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Aerospace & Defense",
+            "Number of shares": "0",
+            "Principle": "8580000",
+            "Market value": "9155432",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Boeing Co. 6.53%, 05/01/2034",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Aerospace & Defense",
+            "Number of shares": "0",
+            "Principle": "320000",
+            "Market value": "343726",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Boeing Co. 6.86%, 05/01/2054",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Aerospace & Defense",
+            "Number of shares": "0",
+            "Principle": "4260000",
+            "Market value": "4549781",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "HEICO Corp. 5.25%, 08/01/2028",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Aerospace & Defense",
+            "Number of shares": "0",
+            "Principle": "3630000",
+            "Market value": "3707510",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "L3Harris Technologies, Inc. 5.05%, 06/01/2029",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Aerospace & Defense",
+            "Number of shares": "0",
+            "Principle": "4160000",
+            "Market value": "4226604",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "L3Harris Technologies, Inc. 5.25%, 06/01/2031",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Aerospace & Defense",
+            "Number of shares": "0",
+            "Principle": "11830000",
+            "Market value": "12110054",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Lockheed Martin Corp. 4.50%, 05/15/2036",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Aerospace & Defense",
+            "Number of shares": "0",
+            "Principle": "3885000",
+            "Market value": "3704321",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Lockheed Martin Corp. 5.20%, 02/15/2064",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Aerospace & Defense",
+            "Number of shares": "0",
+            "Principle": "3795000",
+            "Market value": "3444248",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Northrop Grumman Corp. 4.03%, 10/15/2047",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Aerospace & Defense",
+            "Number of shares": "0",
+            "Principle": "5215000",
+            "Market value": "4086661",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Northrop Grumman Corp. 5.20%, 06/01/2054",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Aerospace & Defense",
+            "Number of shares": "0",
+            "Principle": "18600000",
+            "Market value": "17129267",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "RTX Corp. 3.75%, 11/01/2046",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Aerospace & Defense",
+            "Number of shares": "0",
+            "Principle": "5000000",
+            "Market value": "3745778",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "RTX Corp. 6.00%, 03/15/2031",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Aerospace & Defense",
+            "Number of shares": "0",
+            "Principle": "4140000",
+            "Market value": "4423194",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Spirit AeroSystems, Inc. 9.38%, 11/30/2029(2)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Aerospace & Defense",
+            "Number of shares": "0",
+            "Principle": "4040000",
+            "Market value": "4299291",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "TransDigm, Inc. 4.88%, 05/01/2029",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Aerospace & Defense",
+            "Number of shares": "0",
+            "Principle": "50000",
+            "Market value": "48251",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "TransDigm, Inc. 5.50%, 11/15/2027",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Aerospace & Defense",
+            "Number of shares": "0",
+            "Principle": "3000000",
+            "Market value": "2985718",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "TransDigm, Inc. 6.63%, 03/01/2032(2)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Aerospace & Defense",
+            "Number of shares": "0",
+            "Principle": "295000",
+            "Market value": "302185",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "TransDigm, Inc. 6.75%, 08/15/2028(2)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Aerospace & Defense",
+            "Number of shares": "0",
+            "Principle": "1565000",
+            "Market value": "1596447",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "TransDigm, Inc. 7.13%, 12/01/2031(2)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Aerospace & Defense",
+            "Number of shares": "0",
+            "Principle": "535000",
+            "Market value": "556072",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Archer-Daniels-Midland Co. 4.50%, 08/15/2033",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Agriculture",
+            "Number of shares": "0",
+            "Principle": "8425000",
+            "Market value": "8150355",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "BAT Capital Corp. 3.22%, 09/06/2026",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Agriculture",
+            "Number of shares": "0",
+            "Principle": "8515000",
+            "Market value": "8379047",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "BAT Capital Corp. 5.35%, 08/15/2032",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Agriculture",
+            "Number of shares": "0",
+            "Principle": "13245000",
+            "Market value": "13319359",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "BAT Capital Corp. 5.63%, 08/15/2035",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Agriculture",
+            "Number of shares": "0",
+            "Principle": "10040000",
+            "Market value": "10080139",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "BAT Capital Corp. 5.83%, 02/20/2031",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Agriculture",
+            "Number of shares": "0",
+            "Principle": "4550000",
+            "Market value": "4736862",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Cargill, Inc. 4.63%, 02/11/2028(2)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Agriculture",
+            "Number of shares": "0",
+            "Principle": "16000000",
+            "Market value": "16184911",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Darling Ingredients, Inc. 6.00%, 06/15/2030(2)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Agriculture",
+            "Number of shares": "0",
+            "Principle": "1515000",
+            "Market value": "1510727",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "JBS USA LUX SARL/JBS USA Food Co./JBS USA Foods Group 5.95%, 04/20/2035 (2)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "LUX",
+            "Sector": "Agriculture",
+            "Number of shares": "0",
+            "Principle": "18550000",
+            "Market value": "19089413",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "MHP Lux SA 6.25%, 09/19/2029(1)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "LUX",
+            "Sector": "Agriculture",
+            "Number of shares": "0",
+            "Principle": "2434000",
+            "Market value": "1976277",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "MHP Lux SA 6.95%, 04/03/2026(1)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "LUX",
+            "Sector": "Agriculture",
+            "Number of shares": "0",
+            "Principle": "882000",
+            "Market value": "815850",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Philip Morris International, Inc. 4.13%, 04/28/2028",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Agriculture",
+            "Number of shares": "0",
+            "Principle": "15275000",
+            "Market value": "15258308",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Philip Morris International, Inc. 4.75%, 11/01/2031",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Agriculture",
+            "Number of shares": "0",
+            "Principle": "3700000",
+            "Market value": "3713202",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Philip Morris International, Inc. 5.13%, 02/15/2030",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Agriculture",
+            "Number of shares": "0",
+            "Principle": "10885000",
+            "Market value": "11165716",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Philip Morris International, Inc. 5.50%, 09/07/2030",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Agriculture",
+            "Number of shares": "0",
+            "Principle": "14100000",
+            "Market value": "14736973",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Reynolds American, Inc. 4.45%, 06/12/2025",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Agriculture",
+            "Number of shares": "0",
+            "Principle": "2216000",
+            "Market value": "2214788",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Reynolds American, Inc. 5.85%, 08/15/2045",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Agriculture",
+            "Number of shares": "0",
+            "Principle": "6000000",
+            "Market value": "5621095",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "American Airlines, Inc. 8.50%, 05/15/2029(2)(3)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Airlines",
+            "Number of shares": "0",
+            "Principle": "435000",
+            "Market value": "443349",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "JetBlue Airways Corp./JetBlue Loyalty LP 9.88%, 09/20/2031(2)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Airlines",
+            "Number of shares": "0",
+            "Principle": "825000",
+            "Market value": "759931",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Tapestry, Inc. 5.50%, 03/11/2035",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Apparel",
+            "Number of shares": "0",
+            "Principle": "7050000",
+            "Market value": "6866083",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Daimler Truck Finance North America LLC 5.38%, 01/13/2032(2)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Auto Manufacturers",
+            "Number of shares": "0",
+            "Principle": "13285000",
+            "Market value": "13304065",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Ford Motor Co. 4.75%, 01/15/2043",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Auto Manufacturers",
+            "Number of shares": "0",
+            "Principle": "725000",
+            "Market value": "542134",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Ford Motor Credit Co. LLC 2.90%, 02/10/2029",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Auto Manufacturers",
+            "Number of shares": "0",
+            "Principle": "715000",
+            "Market value": "636098",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Ford Motor Credit Co. LLC 3.38%, 11/13/2025",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Auto Manufacturers",
+            "Number of shares": "0",
+            "Principle": "2635000",
+            "Market value": "2604208",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Ford Motor Credit Co. LLC 5.88%, 11/07/2029",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Auto Manufacturers",
+            "Number of shares": "0",
+            "Principle": "590000",
+            "Market value": "580644",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Ford Motor Credit Co. LLC 5.92%, 03/20/2028",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Auto Manufacturers",
+            "Number of shares": "0",
+            "Principle": "316000",
+            "Market value": "314300",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "General Motors Financial Co., Inc. 1.50%, 06/10/2026",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Auto Manufacturers",
+            "Number of shares": "0",
+            "Principle": "10670000",
+            "Market value": "10277720",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "General Motors Financial Co., Inc. 3.10%, 01/12/2032",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Auto Manufacturers",
+            "Number of shares": "0",
+            "Principle": "315000",
+            "Market value": "269937",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "General Motors Financial Co., Inc. 5.55%, 07/15/2029",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Auto Manufacturers",
+            "Number of shares": "0",
+            "Principle": "205000",
+            "Market value": "206487",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Adient Global Holdings Ltd. 7.50%, 02/15/2033(2)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Auto Parts & Equipment",
+            "Number of shares": "0",
+            "Principle": "2350000",
+            "Market value": "2226809",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Anheuser-Busch Cos. LLC/Anheuser-Busch InBev Worldwide, Inc. 4.70%, 02/01/2036",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Beverages",
+            "Number of shares": "0",
+            "Principle": "15055000",
+            "Market value": "14554313",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Anheuser-Busch Cos. LLC/Anheuser-Busch InBev Worldwide, Inc. 4.90%, 02/01/2046",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Beverages",
+            "Number of shares": "0",
+            "Principle": "10156000",
+            "Market value": "9259208",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Anheuser-Busch InBev Worldwide, Inc. 5.55%, 01/23/2049",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Beverages",
+            "Number of shares": "0",
+            "Principle": "8950000",
+            "Market value": "8856260",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Bacardi Ltd. 2.75%, 07/15/2026(2)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Beverages",
+            "Number of shares": "0",
+            "Principle": "6215000",
+            "Market value": "6075489",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Bacardi Ltd. 5.15%, 05/15/2038(2)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Beverages",
+            "Number of shares": "0",
+            "Principle": "5365000",
+            "Market value": "4859762",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Bacardi Ltd./Bacardi-Martini BV 5.25%, 01/15/2029(2)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Beverages",
+            "Number of shares": "0",
+            "Principle": "2395000",
+            "Market value": "2425802",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Bacardi Ltd./Bacardi-Martini BV 5.40%, 06/15/2033(2)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Beverages",
+            "Number of shares": "0",
+            "Principle": "11663000",
+            "Market value": "11326376",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Bacardi-Martini BV 5.55%, 02/01/2030(2)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Beverages",
+            "Number of shares": "0",
+            "Principle": "9790000",
+            "Market value": "9985801",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Bacardi-Martini BV 6.00%, 02/01/2035(2)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Beverages",
+            "Number of shares": "0",
+            "Principle": "1345000",
+            "Market value": "1349755",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Central American Bottling Corp./CBC Bottling Holdco SL/Beliv Holdco SL 5.25%, 04/27/2029(1)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Beverages",
+            "Number of shares": "0",
+            "Principle": "1085000",
+            "Market value": "1038305",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Central American Bottling Corp./CBC Bottling Holdco SL/Beliv Holdco SL 5.25%, 04/27/2029(2)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Beverages",
+            "Number of shares": "0",
+            "Principle": "714000",
+            "Market value": "683271",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Coca-Cola Co. 4.65%, 08/14/2034",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Beverages",
+            "Number of shares": "0",
+            "Principle": "5525000",
+            "Market value": "5522659",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Coca-Cola Co. 5.30%, 05/13/2054",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Beverages",
+            "Number of shares": "0",
+            "Principle": "13120000",
+            "Market value": "12673981",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Constellation Brands, Inc. 4.80%, 05/01/2030(4)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Beverages",
+            "Number of shares": "0",
+            "Principle": "2255000",
+            "Market value": "2258961",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Amgen, Inc. 5.60%, 03/02/2043",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Biotechnology",
+            "Number of shares": "0",
+            "Principle": "19500000",
+            "Market value": "18972074",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Gilead Sciences, Inc. 2.60%, 10/01/2040",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Biotechnology",
+            "Number of shares": "0",
+            "Principle": "3965000",
+            "Market value": "2804157",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Gilead Sciences, Inc. 4.80%, 11/15/2029",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Biotechnology",
+            "Number of shares": "0",
+            "Principle": "6210000",
+            "Market value": "6319028",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Illumina, Inc. 5.75%, 12/13/2027",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Biotechnology",
+            "Number of shares": "0",
+            "Principle": "5999000",
+            "Market value": "6137315",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Royalty Pharma PLC 1.75%, 09/02/2027",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Biotechnology",
+            "Number of shares": "0",
+            "Principle": "17575000",
+            "Market value": "16481369",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Royalty Pharma PLC 2.20%, 09/02/2030",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Biotechnology",
+            "Number of shares": "0",
+            "Principle": "13405000",
+            "Market value": "11630046",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Royalty Pharma PLC 5.15%, 09/02/2029",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Biotechnology",
+            "Number of shares": "0",
+            "Principle": "2085000",
+            "Market value": "2106702",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Avient Corp. 7.13%, 08/01/2030(2)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Chemicals",
+            "Number of shares": "0",
+            "Principle": "1865000",
+            "Market value": "1901550",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Axalta Coating Systems Dutch Holding B BV 7.25%, 02/15/2031(2)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Chemicals",
+            "Number of shares": "0",
+            "Principle": "1620000",
+            "Market value": "1677461",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Braskem Netherlands Finance BV 4.50%, 01/31/2030(1)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Chemicals",
+            "Number of shares": "0",
+            "Principle": "4124000",
+            "Market value": "3418899",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Braskem Netherlands Finance BV 5.88%, 01/31/2050(1)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Chemicals",
+            "Number of shares": "0",
+            "Principle": "450000",
+            "Market value": "304690",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Braskem Netherlands Finance BV 8.00%, 10/15/2034(2)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Chemicals",
+            "Number of shares": "0",
+            "Principle": "1255000",
+            "Market value": "1119774",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Celanese U.S. Holdings LLC 6.75%, 04/15/2033",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Chemicals",
+            "Number of shares": "0",
+            "Principle": "575000",
+            "Market value": "539743",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Chemours Co. 4.63%, 11/15/2029(2)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Chemicals",
+            "Number of shares": "0",
+            "Principle": "935000",
+            "Market value": "782948",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "International Flavors & Fragrances, Inc. 2.30%, 11/01/2030(2)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Chemicals",
+            "Number of shares": "0",
+            "Principle": "690000",
+            "Market value": "600480",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Mativ Holdings, Inc. 8.00%, 10/01/2029(2)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Chemicals",
+            "Number of shares": "0",
+            "Principle": "2905000",
+            "Market value": "2414903",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "OCP SA 6.10%, 04/30/2030(2)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Chemicals",
+            "Number of shares": "0",
+            "Principle": "2908000",
+            "Market value": "2909895",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "OCP SA 6.70%, 03/01/2036(2)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Chemicals",
+            "Number of shares": "0",
+            "Principle": "3512000",
+            "Market value": "3475413",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "OCP SA 7.50%, 05/02/2054(1)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Chemicals",
+            "Number of shares": "0",
+            "Principle": "1603000",
+            "Market value": "1574947",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "OCP SA 7.50%, 05/02/2054(2)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Chemicals",
+            "Number of shares": "0",
+            "Principle": "391000",
+            "Market value": "384157",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Olympus Water U.S. Holding Corp. 7.25%, 06/15/2031(2)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Chemicals",
+            "Number of shares": "0",
+            "Principle": "465000",
+            "Market value": "465000",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Olympus Water U.S. Holding Corp. 9.75%, 11/15/2028(2)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Chemicals",
+            "Number of shares": "0",
+            "Principle": "4150000",
+            "Market value": "4324126",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Sasol Financing USA LLC 5.50%, 03/18/2031",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Chemicals",
+            "Number of shares": "0",
+            "Principle": "2105000",
+            "Market value": "1629473",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "SCIH Salt Holdings, Inc. 4.88%, 05/01/2028(2)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Chemicals",
+            "Number of shares": "0",
+            "Principle": "620000",
+            "Market value": "593961",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Sherwin-Williams Co. 2.90%, 03/15/2052",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Chemicals",
+            "Number of shares": "0",
+            "Principle": "6835000",
+            "Market value": "4091614",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Tronox, Inc. 4.63%, 03/15/2029(2)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Chemicals",
+            "Number of shares": "0",
+            "Principle": "930000",
+            "Market value": "752811",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Banca Transilvania SA 5.13%, 09/30/2030, (5.13% fixed rate until 09/30/2029; 1 yr. EURIBOR ICE Swap + 2.95% thereafter)(1)(5)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "ROU",
+            "Sector": "Commercial Banks",
+            "Number of shares": "0",
+            "Principle": "400000",
+            "Market value": "451710",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Banca Transilvania SA 7.25%, 12/07/2028, (7.25% fixed rate until 12/07/2027; 1 yr. EURIBOR ICE Swap + 4.29% thereafter)(1)(5)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "ROU",
+            "Sector": "Commercial Banks",
+            "Number of shares": "0",
+            "Principle": "2560000",
+            "Market value": "3087560",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Banca Transilvania SA 8.88%, 04/27/2027, (8.88% fixed rate until 04/27/2026; 1 yr. EURIBOR ICE Swap + 5.58% thereafter)(1)(5)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "ROU",
+            "Sector": "Commercial Banks",
+            "Number of shares": "0",
+            "Principle": "2610000",
+            "Market value": "3074551",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Banco de Credito del Peru SA 3.13%, 07/01/2030, (3.13% fixed rate until 07/01/2025; 5 yr. USD CMT + 3.00% thereafter)(1)(5)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "PER",
+            "Sector": "Commercial Banks",
+            "Number of shares": "0",
+            "Principle": "1162000",
+            "Market value": "1157663",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Banco de Credito del Peru SA 3.13%, 07/01/2030, (3.13% fixed rate until 07/01/2025; 5 yr. USD CMT + 3.00% thereafter)(2)(5)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "PER",
+            "Sector": "Commercial Banks",
+            "Number of shares": "0",
+            "Principle": "409000",
+            "Market value": "407474",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Banco de Credito del Peru SA 3.25%, 09/30/2031, (3.25% fixed rate until 09/30/2026; 5 yr. USD CMT + 2.45% thereafter)(1)(5)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "PER",
+            "Sector": "Commercial Banks",
+            "Number of shares": "0",
+            "Principle": "460000",
+            "Market value": "442195",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Banco de Credito del Peru SA 6.45%, 07/30/2035, (6.45% fixed rate until 04/30/2030; 5 yr. USD CMT + 2.49% thereafter)(2)(5)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "PER",
+            "Sector": "Commercial Banks",
+            "Number of shares": "0",
+            "Principle": "1598000",
+            "Market value": "1594325",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Banco de Credito e Inversiones SA 3.50%, 10/12/2027(1)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "CHL",
+            "Sector": "Commercial Banks",
+            "Number of shares": "0",
+            "Principle": "1122000",
+            "Market value": "1093216",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Bank of America Corp. 2.48%, 09/21/2036, (2.48% fixed rate until 09/21/2031; 5 yr. USD CMT + 1.20% thereafter)(5)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Commercial Banks",
+            "Number of shares": "0",
+            "Principle": "25255000",
+            "Market value": "21071536",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Bank of America Corp. 2.50%, 02/13/2031, (2.50% fixed rate until 02/13/2030; 3 mo. USD Term SOFR + 1.25% thereafter)(5)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "USA",
+            "Sector": "Commercial Banks",
+            "Number of shares": "0",
+            "Principle": "8980000",
+            "Market value": "8128588",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "2.59%, 04/29/2031, (2.59% fixed rate until 04/29/2030; 6 mo. USD SOFR + 2.15% thereafter)(5)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "null",
+            "Sector": "Commercial Banks",
+            "Number of shares": "10000000.0",
+            "Principle": "10000000.0",
+            "Market value": "9035511.0",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "2.68%, 06/19/2041, (2.68% fixed rate until 06/19/2040; 6 mo. USD SOFR + 1.93% thereafter)(5)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "null",
+            "Sector": "Commercial Banks",
+            "Number of shares": "12800000.0",
+            "Principle": "12800000.0",
+            "Market value": "9070934.0",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "3.71%, 04/24/2028, (3.71% fixed rate until 04/24/2027; 3 mo. USD Term SOFR + 1.77% thereafter)(5)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "null",
+            "Sector": "Commercial Banks",
+            "Number of shares": "10000000.0",
+            "Principle": "10000000.0",
+            "Market value": "9856363.0",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "3.82%, 01/20/2028, (3.82% fixed rate until 01/20/2027; 3 mo. USD Term SOFR + 1.84% thereafter)(5)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "null",
+            "Sector": "Commercial Banks",
+            "Number of shares": "6550000.0",
+            "Principle": "6550000.0",
+            "Market value": "6475695.0",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "4.08%, 03/20/2051, (4.08% fixed rate until 03/20/2050; 3 mo. USD Term SOFR + 3.41% thereafter)(5)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "null",
+            "Sector": "Commercial Banks",
+            "Number of shares": "3625000.0",
+            "Principle": "3625000.0",
+            "Market value": "2796378.0",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "4.24%, 04/24/2038, (4.24% fixed rate until 04/24/2037; 3 mo. USD Term SOFR + 2.08% thereafter)(5)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "null",
+            "Sector": "Commercial Banks",
+            "Number of shares": "3225000.0",
+            "Principle": "3225000.0",
+            "Market value": "2883933.0",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "4.33%, 03/15/2050, (4.33% fixed rate until 03/15/2049; 3 mo. USD Term SOFR + 1.78% thereafter)(5)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "null",
+            "Sector": "Commercial Banks",
+            "Number of shares": "5935000.0",
+            "Principle": "5935000.0",
+            "Market value": "4808105.0",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "5.52%, 10/25/2035, (5.52% fixed rate until 10/25/2034; 6 mo. USD SOFR + 1.74% thereafter)(5)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "null",
+            "Sector": "Commercial Banks",
+            "Number of shares": "5200000.0",
+            "Principle": "5200000.0",
+            "Market value": "5100335.0",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "5.93%, 09/15/2027, (5.93% fixed rate until 09/15/2026; 6 mo. USD SOFR + 1.34% thereafter)(5)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "null",
+            "Sector": "Commercial Banks",
+            "Number of shares": "5480000.0",
+            "Principle": "5480000.0",
+            "Market value": "5584677.0",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "6.63%, 05/01/2030, (6.63% fixed rate until 05/01/2030; 5 yr. USD CMT + 2.68% thereafter)(5)(6)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "null",
+            "Sector": "Commercial Banks",
+            "Number of shares": "1070000.0",
+            "Principle": "1070000.0",
+            "Market value": "1070493.0",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Bank of New York Mellon 4.73%, 04/20/2029, (4.73% fixed rate until 04/20/2028; 6 mo. USD SOFR + 1.14% thereafter)(5)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "null",
+            "Sector": "Commercial Banks",
+            "Number of shares": "4235000.0",
+            "Principle": "4235000.0",
+            "Market value": "4294783.0",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Bank of New York Mellon Corp. 4.94%, 02/11/2031, (4.94% fixed rate until 02/11/2030; 6 mo. USD SOFR + 0.89% thereafter)(5)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "null",
+            "Sector": "Commercial Banks",
+            "Number of shares": "16800000.0",
+            "Principle": "16800000.0",
+            "Market value": "17091093.0",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "5.06%, 07/22/2032, (5.06% fixed rate until 07/22/2031; 6 mo. USD SOFR + 1.23% thereafter)(5)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "null",
+            "Sector": "Commercial Banks",
+            "Number of shares": "12980000.0",
+            "Principle": "12980000.0",
+            "Market value": "13178021.0",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "6.32%, 10/25/2029, (6.32% fixed rate until 10/25/2028; 6 mo. USD SOFR + 1.60% thereafter)(5)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "null",
+            "Sector": "Commercial Banks",
+            "Number of shares": "11035000.0",
+            "Principle": "11035000.0",
+            "Market value": "11719471.0",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Bank Polska Kasa Opieki SA 5.50%, 11/23/2027, (5.50% fixed rate until 11/23/2026; 3 mo. EURIBOR + 2.40% thereafter)(1)(5)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "null",
+            "Sector": "Commercial Banks",
+            "Number of shares": "690000.0",
+            "Principle": "690000.0",
+            "Market value": "806611.0",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Barclays PLC 4.94%, 09/10/2030, (4.94% fixed rate until 09/10/2029; 6 mo. USD SOFR + 1.56% thereafter)(5)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "null",
+            "Sector": "Commercial Banks",
+            "Number of shares": "5510000.0",
+            "Principle": "5510000.0",
+            "Market value": "5502638.0",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Barclays PLC 5.37%, 02/25/2031, (5.37% fixed rate until 02/25/2030; 6 mo. USD SOFR + 1.23% thereafter)(5)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "null",
+            "Sector": "Commercial Banks",
+            "Number of shares": "5900000.0",
+            "Principle": "5900000.0",
+            "Market value": "5978786.0",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Barclays PLC 5.69%, 03/12/2030, (5.69% fixed rate until 03/12/2029; 6 mo. USD SOFR + 1.74% thereafter)(5)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "null",
+            "Sector": "Commercial Banks",
+            "Number of shares": "14330000.0",
+            "Principle": "14330000.0",
+            "Market value": "14722361.0",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Barclays PLC 7.39%, 11/02/2028, (7.39% fixed rate until 11/02/2027; 1 yr. USD CMT + 3.30% thereafter)(5)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "null",
+            "Sector": "Commercial Banks",
+            "Number of shares": "13425000.0",
+            "Principle": "13425000.0",
+            "Market value": "14244158.0",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "9.63%, 12/15/2029, (9.63% fixed rate until 12/15/2029; 5 yr. USD ICESwap+5.78% thereafter)(5)(6)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "null",
+            "Sector": "Commercial Banks",
+            "Number of shares": "14000000.0",
+            "Principle": "14000000.0",
+            "Market value": "15283240.0",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "BBVA Mexico SA Institucion De Banca Multiple Grupo Financiero BBVA Mexico 8.13%, 01/08/2039, (8.13% fixed rate until 01/08/2034; 5 yr. USD CMT + 4.21% thereafter)(2)(5)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "null",
+            "Sector": "Commercial Banks",
+            "Number of shares": "1910000.0",
+            "Principle": "1910000.0",
+            "Market value": "1946139.0",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "BBVA Mexico SA Institucion De Banca Multiple Grupo Financiero BBVA Mexico 8.45%, 06/29/2038, (8.45% fixed rate until 06/29/2033; 5 yr. USD CMT + 4.66% thereafter)(2)(5)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "null",
+            "Sector": "Commercial Banks",
+            "Number of shares": "1585000.0",
+            "Principle": "1585000.0",
+            "Market value": "1645855.0",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "BNP Paribas SA 1.90%, 09/30/2028, (1.90% fixed rate until 09/30/2027; 6 mo. USD SOFR + 1.61% thereafter)(2)(5)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "null",
+            "Sector": "Commercial Banks",
+            "Number of shares": "5200000.0",
+            "Principle": "5200000.0",
+            "Market value": "4863754.0",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "BPCE SA 2.05%, 10/19/2027, (2.05% fixed rate until 10/19/2026; 6 mo. USD SOFR + 1.09% thereafter)(2)(5)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "null",
+            "Sector": "Commercial Banks",
+            "Number of shares": "3100000.0",
+            "Principle": "3100000.0",
+            "Market value": "2983538.0",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "BPCE SA 5.20%, 01/18/2027(2)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "null",
+            "Sector": "Commercial Banks",
+            "Number of shares": "5300000.0",
+            "Principle": "5300000.0",
+            "Market value": "5374365.0",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "BPCE SA 5.88%, 01/14/2031, (5.88% fixed rate until 01/14/2030; 6 mo. USD SOFR + 1.68% thereafter)(2)(5)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "null",
+            "Sector": "Commercial Banks",
+            "Number of shares": "9245000.0",
+            "Principle": "9245000.0",
+            "Market value": "9534424.0",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "BPCE SA 6.71%, 10/19/2029, (6.71% fixed rate until 10/19/2028; 6 mo. USD SOFR + 2.27% thereafter)(2)(5)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "null",
+            "Sector": "Commercial Banks",
+            "Number of shares": "9980000.0",
+            "Principle": "9980000.0",
+            "Market value": "10541741.0",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Citigroup, Inc. 4.66%, 05/24/2028, (4.66% fixed rate until 05/24/2027; 6 mo. USD SOFR + 1.89% thereafter)(5)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "null",
+            "Sector": "Commercial Banks",
+            "Number of shares": "17920000.0",
+            "Principle": "17920000.0",
+            "Market value": "17979664.0",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Citigroup, Inc. 5.61%, 03/04/2056, (5.61% fixed rate until 03/04/2055; 6 mo. USD SOFR + 1.75% thereafter)(5)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "null",
+            "Sector": "Commercial Banks",
+            "Number of shares": "10710000.0",
+            "Principle": "10710000.0",
+            "Market value": "10234159.0",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Citigroup, Inc. 6.75%, 02/15/2030, (6.75% fixed rate until 02/15/2030; 5 yr. USD CMT + 2.57% thereafter)(5)(6)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "null",
+            "Sector": "Commercial Banks",
+            "Number of shares": "10000000.0",
+            "Principle": "10000000.0",
+            "Market value": "9600873.0",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Credit Agricole SA 1.91%, 06/16/2026, (1.91% fixed rate until 06/16/2025; 6 mo. USD SOFR + 1.68% thereafter)(2)(5)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "null",
+            "Sector": "Commercial Banks",
+            "Number of shares": "5076000.0",
+            "Principle": "5076000.0",
+            "Market value": "5057162.0",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Credit Agricole SA 6.32%, 10/03/2029, (6.32% fixed rate until 10/03/2028; 6 mo. USD SOFR + 1.86% thereafter)(2)(5)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "null",
+            "Sector": "Commercial Banks",
+            "Number of shares": "9755000.0",
+            "Principle": "9755000.0",
+            "Market value": "10240817.0",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Danske Bank AS 5.71%, 03/01/2030, (5.71% fixed rate until 03/01/2029; 1 yr. USD CMT + 1.40% thereafter)(2)(5)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "null",
+            "Sector": "Commercial Banks",
+            "Number of shares": "4495000.0",
+            "Principle": "4495000.0",
+            "Market value": "4636395.0",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Deutsche Bank AG 2.31%, 11/16/2027, (2.31% fixed rate until 11/16/2026; 6 mo. USD SOFR + 1.22% thereafter)(5)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "null",
+            "Sector": "Commercial Banks",
+            "Number of shares": "22845000.0",
+            "Principle": "22845000.0",
+            "Market value": "21997069.0",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Deutsche Bank AG 2.55%, 01/07/2028, (2.55% fixed rate until 01/07/2027; 6 mo. USD SOFR + 1.32% thereafter)(5)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "null",
+            "Sector": "Commercial Banks",
+            "Number of shares": "2340000.0",
+            "Principle": "2340000.0",
+            "Market value": "2255204.0",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Deutsche Bank AG 3.55%, 09/18/2031, (3.55% fixed rate until 09/18/2030; 6 mo. USD SOFR + 3.04% thereafter)(5)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "null",
+            "Sector": "Commercial Banks",
+            "Number of shares": "12784000.0",
+            "Principle": "12784000.0",
+            "Market value": "11820457.0",
+            "confidence": "0.99"
+        },
+        {
+            "Security name": "Deutsche Bank AG 5.00%, 09/11/2030, (5.00% fixed rate until 09/11/2029; 6 mo. USD SOFR + 1.70% thereafter)(5)",
+            "Security type": "CORPORATE BONDS",
+            "Country": "null",
+            "Sector": "Commercial Banks",
+            "Number of shares": "5870000.0",
+            "Principle": "5870000.0",
+            "Market value": "5876358.0",
+            "confidence": "0.99"
+        }
+    ]
+}

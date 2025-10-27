@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+ui/__pycache__/
+utils/__pycache__/
+workers/__pycache__/
+
+Requirements.pdf

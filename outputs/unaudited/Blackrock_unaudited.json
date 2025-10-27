@@ -1,0 +1,311 @@
+{
+    "status": "unaudited",
+    "data": [
+        {
+            "Fund name": "BlackRock International Fund",
+            "Report as-of-date": "August 31, 2024",
+            "Schedule of Investments": [
+                {
+                    "Country": "BRA",
+                    "Market value": 31794788,
+                    "Number of shares": 1727039,
+                    "Principle": 0,
+                    "Sector": "null",
+                    "Security name": "XP, Inc., Class A",
+                    "Security type": "Common Stock",
+                    "confidence": 1.0
+                },
+                {
+                    "Country": "CAN",
+                    "Market value": 69533324,
+                    "Number of shares": 590129,
+                    "Principle": 0,
+                    "Sector": "null",
+                    "Security name": "Canadian National Railway Co.",
+                    "Security type": "Common Stock",
+                    "confidence": 1.0
+                },
+                {
+                    "Country": "CAN",
+                    "Market value": 71716917,
+                    "Number of shares": 863943,
+                    "Principle": 0,
+                    "Sector": "null",
+                    "Security name": "Canadian Pacific Kansas City Ltd.",
+                    "Security type": "Common Stock",
+                    "confidence": 1.0
+                },
+                {
+                    "Country": "CAN",
+                    "Market value": 24929366,
+                    "Number of shares": 520627,
+                    "Principle": 0,
+                    "Sector": "null",
+                    "Security name": "Teck Resources Ltd., Class B",
+                    "Security type": "Common Stock",
+                    "confidence": 1.0
+                },
+                {
+                    "Country": "CHN",
+                    "Market value": 78613506,
+                    "Number of shares": 1620900,
+                    "Principle": 0,
+                    "Sector": "null",
+                    "Security name": "Tencent Holdings Ltd.",
+                    "Security type": "Common Stock",
+                    "confidence": 1.0
+                },
+                {
+                    "Country": "DNK",
+                    "Market value": 107071543,
+                    "Number of shares": 770797,
+                    "Principle": 0,
+                    "Sector": "null",
+                    "Security name": "Novo Nordisk A/S, Class B",
+                    "Security type": "Common Stock",
+                    "confidence": 1.0
+                },
+                {
+                    "Country": "FRA",
+                    "Market value": 28426318,
+                    "Number of shares": 152299,
+                    "Principle": 0,
+                    "Sector": "null",
+                    "Security name": "Air Liquide SA",
+                    "Security type": "Common Stock",
+                    "confidence": 1.0
+                },
+                {
+                    "Country": "FRA",
+                    "Market value": 51768531,
+                    "Number of shares": 592413,
+                    "Principle": 0,
+                    "Sector": "null",
+                    "Security name": "Cie de Saint-Gobain SA",
+                    "Security type": "Common Stock",
+                    "confidence": 1.0
+                },
+                {
+                    "Country": "FRA",
+                    "Market value": 55404705,
+                    "Number of shares": 74437,
+                    "Principle": 0,
+                    "Sector": "null",
+                    "Security name": "LVMH Moet Hennessy Louis Vuitton SE",
+                    "Security type": "Common Stock",
+                    "confidence": 1.0
+                },
+                {
+                    "Country": "DEU",
+                    "Market value": 34662479,
+                    "Number of shares": 135103,
+                    "Principle": 0,
+                    "Sector": "null",
+                    "Security name": "adidas AG, Class N",
+                    "Security type": "Common Stock",
+                    "confidence": 1.0
+                },
+                {
+                    "Country": "DEU",
+                    "Market value": 86475780,
+                    "Number of shares": 598034,
+                    "Principle": 0,
+                    "Sector": "null",
+                    "Security name": "Beiersdorf AG",
+                    "Security type": "Common Stock",
+                    "confidence": 1.0
+                },
+                {
+                    "Country": "DEU",
+                    "Market value": 89984829,
+                    "Number of shares": 3162576,
+                    "Principle": 0,
+                    "Sector": "null",
+                    "Security name": "Deutsche Telekom AG, Registered Shares",
+                    "Security type": "Common Stock",
+                    "confidence": 1.0
+                },
+                {
+                    "Country": "DEU",
+                    "Market value": 31627294,
+                    "Number of shares": 861798,
+                    "Principle": 0,
+                    "Sector": "null",
+                    "Security name": "Infineon Technologies AG, Class N",
+                    "Security type": "Common Stock",
+                    "confidence": 1.0
+                },
+                {
+                    "Country": "ITA",
+                    "Market value": 46247153,
+                    "Number of shares": 93070,
+                    "Principle": 0,
+                    "Sector": "null",
+                    "Security name": "Ferrari NV",
+                    "Security type": "Common Stock",
+                    "confidence": 1.0
+                },
+                {
+                    "Country": "ITA",
+                    "Market value": 37496526,
+                    "Number of shares": 8971786,
+                    "Principle": 0,
+                    "Sector": "null",
+                    "Security name": "Intesa Sanpaolo SpA",
+                    "Security type": "Common Stock",
+                    "confidence": 1.0
+                },
+                {
+                    "Country": "JPN",
+                    "Market value": 49701748,
+                    "Number of shares": 913900,
+                    "Principle": 0,
+                    "Sector": "null",
+                    "Security name": "Nintendo Co. Ltd.",
+                    "Security type": "Common Stock",
+                    "confidence": 1.0
+                },
+                {
+                    "Country": "JPN",
+                    "Market value": 61569960,
+                    "Number of shares": 987300,
+                    "Principle": 0,
+                    "Sector": "null",
+                    "Security name": "Recruit Holdings Co. Ltd.",
+                    "Security type": "Common Stock",
+                    "confidence": 1.0
+                },
+                {
+                    "Country": "JPN",
+                    "Market value": 92923774,
+                    "Number of shares": 954100,
+                    "Principle": 0,
+                    "Sector": "null",
+                    "Security name": "Sony Group Corp.",
+                    "Security type": "Common Stock",
+                    "confidence": 1.0
+                },
+                {
+                    "Country": "NLD",
+                    "Market value": 63963482,
+                    "Number of shares": 70926,
+                    "Principle": 0,
+                    "Sector": "null",
+                    "Security name": "ASML Holding NV",
+                    "Security type": "Common Stock",
+                    "confidence": 1.0
+                },
+                {
+                    "Country": "KOR",
+                    "Market value": 58881452,
+                    "Number of shares": 1060195,
+                    "Principle": 0,
+                    "Sector": "null",
+                    "Security name": "Samsung Electronics Co. Ltd.",
+                    "Security type": "Common Stock",
+                    "confidence": 1.0
+                },
+                {
+                    "Country": "CHE",
+                    "Market value": 33517571,
+                    "Number of shares": 572769,
+                    "Principle": 0,
+                    "Sector": "null",
+                    "Security name": "Julius Baer Group Ltd., Registered Shares",
+                    "Security type": "Common Stock",
+                    "confidence": 1.0
+                },
+                {
+                    "Country": "TWN",
+                    "Market value": 67707491,
+                    "Number of shares": 2287000,
+                    "Principle": 0,
+                    "Sector": "null",
+                    "Security name": "Taiwan Semiconductor Manufacturing Co. Ltd.",
+                    "Security type": "Common Stock",
+                    "confidence": 1.0
+                },
+                {
+                    "Country": "GBR",
+                    "Market value": 52349042,
+                    "Number of shares": 298684,
+                    "Principle": 0,
+                    "Sector": "null",
+                    "Security name": "AstraZeneca PLC",
+                    "Security type": "Common Stock",
+                    "confidence": 1.0
+                },
+                {
+                    "Country": "GBR",
+                    "Market value": 36818991,
+                    "Number of shares": 788577,
+                    "Principle": 0,
+                    "Sector": "null",
+                    "Security name": "RELX PLC",
+                    "Security type": "Common Stock",
+                    "confidence": 1.0
+                },
+                {
+                    "Country": "GBR",
+                    "Market value": 63657224,
+                    "Number of shares": 6186681,
+                    "Principle": 0,
+                    "Sector": "null",
+                    "Security name": "Standard Chartered PLC",
+                    "Security type": "Common Stock",
+                    "confidence": 1.0
+                },
+                {
+                    "Country": "USA",
+                    "Market value": 38008360,
+                    "Number of shares": 1080704,
+                    "Principle": 0,
+                    "Sector": "null",
+                    "Security name": "Baker Hughes Co., Class A",
+                    "Security type": "Common Stock",
+                    "confidence": 1.0
+                },
+                {
+                    "Country": "USA",
+                    "Market value": 47333293,
+                    "Number of shares": 176006,
+                    "Principle": 0,
+                    "Sector": "null",
+                    "Security name": "Cadence Design Systems, Inc.(a)",
+                    "Security type": "Common Stock",
+                    "confidence": 1.0
+                },
+                {
+                    "Country": "USA",
+                    "Market value": 83540486,
+                    "Number of shares": 172840,
+                    "Principle": 0,
+                    "Sector": "null",
+                    "Security name": "Mastercard, Inc., Class A",
+                    "Security type": "Common Stock",
+                    "confidence": 1.0
+                },
+                {
+                    "Country": "USA",
+                    "Market value": 58381829,
+                    "Number of shares": 94919,
+                    "Principle": 0,
+                    "Sector": "null",
+                    "Security name": "Thermo Fisher Scientific, Inc.",
+                    "Security type": "Common Stock",
+                    "confidence": 1.0
+                },
+                {
+                    "Country": "null",
+                    "Market value": 15397393,
+                    "Number of shares": 15397393,
+                    "Principle": 0,
+                    "Sector": "null",
+                    "Security name": "BlackRock Liquidity Funds, T-Fund, Institutional Shares, 5.18%",
+                    "Security type": "Money Market Fund",
+                    "confidence": 1.0
+                }
+            ]
+        }
+    ]
+}

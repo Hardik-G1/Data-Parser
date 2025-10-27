@@ -1,0 +1,18 @@
+[
+    {
+        "pdf_type_name": "Blackrock",
+        "page_numbers": "1",
+        "two_section_page": true,
+        "skip_line_if_starts_with": "",
+        "key_mapping": "",
+        "data_points": ""
+    },
+    {
+        "pdf_type_name": "Hartford",
+        "page_numbers": "4-6",
+        "two_section_page": true,
+        "skip_line_if_starts_with": "",
+        "key_mapping": "",
+        "data_points": ""
+    }
+]
